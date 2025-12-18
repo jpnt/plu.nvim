@@ -1,3 +1,5 @@
+# DEPRECATED. USE NATIVE NEOVIM PLUGIN MANAGER (OPTIONALLY WITH A LAZY LOADING LIBRARY!)
+
 # plu: a single-file Neovim plugin manager
 
 A minimal, fast, and dependency-free plugin manager for Neovim written in a single Lua file.
